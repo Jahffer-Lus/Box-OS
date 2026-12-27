@@ -15,18 +15,6 @@ Criador e idealizador do **BOX OS**.
 
 Responsável pela visão do projeto, decisões de design e funcionalidades, testes no hardware, montagem dos componentes e evolução do sistema.
 
-## 🤖 Colaboração
-
-### ChatGPT — OpenAI
-
-Apoio durante o desenvolvimento do projeto, contribuindo com:
-
-- Explicações técnicas e orientação de programação.
-- Sugestões de arquitetura e funcionalidades.
-- Ajuda na criação, revisão e correção de código.
-- Planejamento de módulos, atualizações e documentação.
-- Organização das ideias para o BOX OS Cloud.
-
 ## 🧰 Tecnologias e ferramentas
 
 - **ESP32** — plataforma de hardware principal.
