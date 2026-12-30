@@ -1,0 +1,15 @@
+
+{
+  "apps": [
+    {
+      "name": "Monitor",
+      "version": "1.0",
+      "file": "Monitor.boxapp"
+    },
+    {
+      "name": "Terminal",
+      "version": "1.0",
+      "file": "Terminal.boxapp"
+    }
+  ]
+}
